@@ -1,9 +1,3 @@
-[First Test](https://youtu.be/0erusrj6qt0)
 
-{{#evt:
-service=youtube
-|id=https://youtu.be/0erusrj6qt0
-|alignment=right
-}}
 
-<embedvideo service="youtube">https://youtu.be/0erusrj6qt0</embedvideo>
+[![First Raspy UAV Test](https://i.ytimg.com/vi/0erusrj6qt0/2.jpg?time=1523782394867)](https://youtu.be/0erusrj6qt0 "First Raspy UAV Test")
