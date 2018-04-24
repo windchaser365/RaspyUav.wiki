@@ -1,4 +1,4 @@
-Raspy UAV is a quad-copter Ardupilot project, based on Navio Operating System and a RC Signal acquisition board  based on Microchip PIC18 series uC.
+Raspy UAV is a quad-copter on-board software running on Navio Operating System and performing RC data acquisition thanks to a specific board based on Microchip PIC18 series uC.
 
 ### First test flight video
 
