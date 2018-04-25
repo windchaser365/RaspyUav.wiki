@@ -3,4 +3,4 @@ Communication between Raspberry and RC data acquisition board is based on I2C pr
 
 ### First test flight video
 
-[![First Raspy UAV Test](https://github.com/windchaser365/RaspyUav/blob/master/IMG_20170506_125753_500.jpg)](https://youtu.be/0erusrj6qt0 "First Raspy UAV Test")
+[![First Raspy UAV Test](https://github.com/windchaser365/RaspyUav/blob/master/docs/img/IMG_20170506_125753_500.jpg)](https://youtu.be/0erusrj6qt0 "First Raspy UAV Test")
