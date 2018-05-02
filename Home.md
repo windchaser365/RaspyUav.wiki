@@ -1,6 +1,6 @@
 ## Introduction
 
-Raspy UAV project is a quad-copter drone based on low-cost hardware components. Specifically, _Raspberry Pi2_ board, _NAVIO_ operating system, a self-built board for RC data acquisition (see https://github.com/windchaser365/RaspySensorBoard); 
+Raspy UAV project is a quad-copter drone based on low-cost hardware components. Specifically, _Raspberry Pi2_ board, _NAVIO_ operating system and the following:
 
 * MPU9250 Inertial Sensor and compass communicating via SPI
 * MS5611 barometer via I2C
