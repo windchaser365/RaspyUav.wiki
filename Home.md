@@ -1,6 +1,6 @@
 ## Introduction
 
-Raspy UAV is a pilot project based easy-to-find HW and SW components like Ardupilot, _Raspberry Pi2_ board, _NAVIO_ operating system and the following specific units:
+Raspy UAV is a pilot project based on easy-to-find HW and SW components like Ardupilot, _Raspberry Pi2_ board, _NAVIO_ operating system and the following specific units:
 
 * MPU9250 Inertial Sensor and compass (via I2C)
 * MS5611 barometer (via I2C)
