@@ -1,14 +1,15 @@
 ## Introduction
 
-Raspy UAV project is a quad-copter drone based on low-cost hardware components. Specifically, _Raspberry Pi2_ board, _NAVIO_ operating system and the following:
+Raspy UAV project is a UAV (quad-copter) pilot project based easy-to-find HW and SW components like Ardupilot, Raspberry Pi2_ board, _NAVIO_ operating system and the following specific units:
 
-* MPU9250 Inertial Sensor and compass
-* MS5611 barometer
-* PCA9685 PWM generator (_Adafruit 16-Channel_ 12-bit PWM/Servo Driver)
-* PIC18FJ11 for the RC input, battery and sonar monitor (see RaspySensorBoard repo) 
-* uBLOX M6N GPS module via SPI
+* MPU9250 Inertial Sensor and compass (via I2C)
+* MS5611 barometer (via I2C)
+* PCA9685 PWM generator  (via I2C)
+* PIC18FJ11 for the RC input, battery and sonar monitor (via I2C, see RaspySensorBoard repo) 
+* uBLOX M6N GPS module (via SPI)
 
-Communication between Raspberry and sensor board is based on I2C protocol where Raspberry acts as master and the uC as slave. Data acquisition occurs periodically at a rate high enough to guarantee safe control of the aircraft.
+The big advantage of this setup is that there is no need for a PCB because each one is already provided with its own and only needs power and data connection (I2C, SPI). So it is very easy to integrate the whole system. 
+The focus of this pilot project is then to act as a low-cost baseline for easy HW/SW extensions, paving the way for possible new applications.
 
 ### First test flight video
 
