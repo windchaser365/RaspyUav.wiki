@@ -1,6 +1,6 @@
 ## Introduction
 
-Raspy UAV project is a UAV (quad-copter) pilot project based easy-to-find HW and SW components like Ardupilot, Raspberry Pi2_ board, _NAVIO_ operating system and the following specific units:
+Raspy UAV project is a quad-copter pilot project based easy-to-find HW and SW components like Ardupilot, Raspberry Pi2_ board, _NAVIO_ operating system and the following specific units:
 
 * MPU9250 Inertial Sensor and compass (via I2C)
 * MS5611 barometer (via I2C)
