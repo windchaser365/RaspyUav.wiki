@@ -8,7 +8,7 @@ Raspy UAV project is a quad-copter pilot project based easy-to-find HW and SW co
 * PIC18FJ11 for the RC input, battery and sonar monitor (via I2C, see RaspySensorBoard repo) 
 * uBLOX M6N GPS module (via SPI)
 
-The big advantage of this setup is that there is no need for a PCB because each one is already provided with its own and only needs power and data connection (I2C, SPI). So it is very easy to integrate the whole system. 
+The advantage of this setup is that there is no need for a PCB because each one is already provided with its own and only needs power and data connection (I2C, SPI). So it is very easy to integrate the whole system. 
 The focus of this pilot project is then to act as a low-cost baseline for easy HW/SW extensions, paving the way for possible new applications.
 
 ### First test flight video
