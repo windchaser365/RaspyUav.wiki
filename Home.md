@@ -9,7 +9,7 @@ Raspy UAV is a pilot project based on easy-to-find HW and SW components like Ard
 * uBLOX M6N GPS module (via SPI)
 
 The advantage of this setup is that there is no need for a PCB because each one is already provided with its own and only needs power and data connection (I2C, SPI). So it is very easy to integrate the whole system. 
-The focus of this pilot project is then to act as a low-cost baseline for easy HW/SW extensions, paving the way for possible new applications.
+The focus of the project is then to act as a low-cost baseline for easy HW/SW extensions, paving the way for possible new applications.
 
 ### First test flight video
 
